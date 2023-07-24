@@ -1,7 +1,3 @@
-# Deployment with AWS S3
-
-This document describes how to do a deployment of Send in AWS S3.
-
 ## AWS requirements
 
 ### Security groups (2)

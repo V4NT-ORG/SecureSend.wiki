@@ -1,5 +1,3 @@
-## DMCA Takedown Process Request
-
 In cases of a DMCA notice, or other abuse yet to be determined, a file has to be removed from the service.
 
 Files can be delisted and made inaccessible by removing their record from Redis.

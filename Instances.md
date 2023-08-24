@@ -1,10 +1,7 @@
 - [Instances](#instances)
 - [Live Status](#live-status)
 - [How to use](#how-to-use-cli)
-- [Host your own instance](#deploy-with-docker)
-- [Security Audits](#security-audits)
 - [Submit changes](#submit-changes)
-- [DMCA Takedown Process Request](#dmca-takedown-process-request)
 
 This page does not give any promises or warranties with regard to instance
 security and reliability.

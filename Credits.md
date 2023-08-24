@@ -7,6 +7,6 @@ The [```branch-send-v4```](https://gitlab.com/timvisee/send/-/tree/send-v4) bran
 experimental version which was still a work in progress (featuring file
 reporting, download tokens, trust warnings and FxA changes), this has
 selectively been merged into this fork.
-Please consider to [donate](https://timvisee.com/donate) to allow me to keep working on this.
+Please consider to [donate](https://www.whateveritworks.org/donate) to allow me to keep working on this.
 
 Thanks [Mozilla](https://mozilla.org) for building this amazing tool!

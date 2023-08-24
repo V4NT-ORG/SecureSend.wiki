@@ -1,5 +1,5 @@
-- Web: [```send```](https://github.com/timvisee/send)
-- Command-line: [```ffsend```](https://github.com/timvisee/ffsend)
+- Web: [```send```](https://github.com/WhateverItWorks/send-reworked)
+- Command-line: [```ffsend```](https://github.com/WhateverItWorks/ffsend-reworked)
 - Android: [```Android```](#android)
 - iOS: [```iOS```](#ios)
 - Thunderbird: [```FileLink Provider for Send```](https://addons.thunderbird.net/thunderbird/addon/filelink-provider-for-send/)

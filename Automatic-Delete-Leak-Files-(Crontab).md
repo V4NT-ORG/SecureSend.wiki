@@ -1,5 +1,3 @@
-
-
 # Delete leaked Send upload files older than 7 days (and a bit) every hour
 0 * * * * find /usr/share/nginx/send/uploads/ -mmin +10130 -exec rm {} \;
 
